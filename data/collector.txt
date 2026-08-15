@@ -1,0 +1,46 @@
+[2026-08-15 13:18:37]
+Return code: 0
+STDOUT:
+<REDACTED> Sending request to Paytm...
+HTTP 200 | <REDACTED> <REDACTED> <REDACTED> | Response length: 19595 bytes
+<REDACTED>
+Paytm APDCL <REDACTED> Collector
+<REDACTED>
+
+<REDACTED> <REDACTED> 13:18:36
+Consumer: <REDACTED>
+Operator: APDCL, Assam
+
+Current Meter Balance: 183.4
+Last Month <REDACTED> 1830.78
+APDCL <REDACTED> ID: <REDACTED>
+
+Status: SUCCESS
+<REDACTED>
+
+STDERR:
+
+----------------------------------------
+[2026-08-15 13:32:51]
+Return code: 0
+STDOUT:
+<REDACTED> Sending request to Paytm...
+HTTP 200 | <REDACTED> <REDACTED> <REDACTED> | Response length: 20238 bytes
+<REDACTED>
+Paytm APDCL <REDACTED> Collector
+<REDACTED>
+
+<REDACTED> <REDACTED> 13:32:51
+Consumer: <REDACTED>
+Operator: APDCL, Assam
+
+Current Meter Balance: 183.4
+Last Month <REDACTED> 1830.78
+APDCL <REDACTED> ID: <REDACTED>
+
+Status: SUCCESS
+<REDACTED>
+
+STDERR:
+
+----------------------------------------

@@ -1,0 +1,33 @@
+timestamp,return_code,status,consumer_masked,operator,current_meter_balance,last_month_consumption,apdcl_transaction_id,stdout_snippet
+2026-08-15T13:18:37.040435,0,SUCCESS,********6257,"APDCL, Assam",183.4,1830.78,009010046257SPBBPS15082026115532,"<REDACTED> Sending request to Paytm...
+HTTP 200 | <REDACTED> <REDACTED> <REDACTED> | Response length: 19595 bytes
+<REDACTED>
+Paytm APDCL <REDACTED> Collector
+<REDACTED>
+
+<REDACTED> <REDACTED> 13:18:36
+Consumer: <REDACTED>
+Operator: APDCL, Assam
+
+Current Meter Balance: 183.4
+Last Month <REDACTED> 1830.78
+APDCL <REDACTED> ID: <REDACTED>
+
+Status: SUCCESS
+<REDACTED>"
+2026-08-15T13:32:51.148021,0,SUCCESS,********6257,"APDCL, Assam",183.4,1830.78,009010046257SPBBPS15082026115532,"<REDACTED> Sending request to Paytm...
+HTTP 200 | <REDACTED> <REDACTED> <REDACTED> | Response length: 20238 bytes
+<REDACTED>
+Paytm APDCL <REDACTED> Collector
+<REDACTED>
+
+<REDACTED> <REDACTED> 13:32:51
+Consumer: <REDACTED>
+Operator: APDCL, Assam
+
+Current Meter Balance: 183.4
+Last Month <REDACTED> 1830.78
+APDCL <REDACTED> ID: <REDACTED>
+
+Status: SUCCESS
+<REDACTED>"
